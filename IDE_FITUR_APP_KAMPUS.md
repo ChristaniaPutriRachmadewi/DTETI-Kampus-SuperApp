@@ -27,7 +27,7 @@ Silakan tambahkan ide fitur Anda di bawah kategori yang paling sesuai. Jika Anda
 
 <!-- START MENAMBAHKAN DI SINI -->
 
-    s1. Help map out and visualize upcoming quizzes
+    1. Help map out and visualize upcoming quizzes
     2. Remind students for upcoming quizzes
     3. Make notes based on the upcoming quiz's materials and what need to be studied.
 
